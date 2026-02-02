@@ -1,0 +1,5 @@
+<div>
+    {{URL::current()}}
+
+
+</div>
